@@ -23,9 +23,9 @@
 class NirmalKumar:
     def __init__(self):
         self.name       = "Nirmal Kumar T"
-        self.location   = "Sharjah, UAE 🇦🇪"
+        self.location   = "Dubai, UAE 🇦🇪"
         self.degree     = "B.E. CSE (AI & ML) @ AMET University"
-        self.cgpa       = 8.0 / 10.0
+        self.cgpa       = 8.11 / 10.0
         self.stack      = [
             "Python", "TensorFlow", "Scikit-learn",
             "Flask", "OpenCV", "Pandas", "NumPy", "SQL"
